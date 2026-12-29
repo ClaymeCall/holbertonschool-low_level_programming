@@ -21,3 +21,8 @@ This repository and project were made in the context of learning at Holberton Sc
 - **structures_typedef**: Structures and type definitions
 - **variables_if_else_while**: Variables, conditionals, and loops
 - **variadic_functions**: Variadic functions and variable arguments
+
+## AI Usage Disclosure
+
+This project was developed entirely without AI assistance: no AI code generation tools or AI-assisted programming were used.
+
